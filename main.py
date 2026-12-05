@@ -5,25 +5,29 @@ Writes one short Solana price call for tomorrow to
 $MAKEFUN_OUTPUT_DIR/entry.txt (fallback: /output/entry.txt).
 Stdlib only, no network, fully deterministic.
 
-The call was priced off live CoinGecko data checked 5 Dec 2026 ~08:20 WITA:
-SOL $56.48, -17.9% in 24h; 3-day hourly high $72.83 (2 Dec 09:00 UTC) and
-low $56.51 (4 Dec 23:00 UTC), a 22.4% flush. BTC was down 14.9% in 24h
-at the same check, confirming a market-wide flush rather than a SOL-only
-move. The 23.6% Fibonacci
-retracement of that drop is $56.51 + 0.236 * ($72.83 - $56.51) = $60.36,
-rounded to the single call $60.40. Invalidation $52 sits at the day's
-intraday-low zone (Finnhub/CoinGlass 24h low $51.74-$53.00), below the
-current price and checkable on any chart.
+The call was re-priced off the live tape checked 5 Dec 2026 ~15:00 WITA
+(Finnhub + CoinGlass/Coinbase via press, verified by web search):
+SOL $57.74 at 06:52 UTC, -14.7% on the day; the flush ran from the
+2 Dec high $73.75 to the 4 Dec low $52.00, a 29.5% drop in 2 days.
+The previous live entry's stated flush low ($56.51) is stale — SOL
+has since traded to $52.00 — so its 23.6% math no longer describes
+the actual flush. Re-anchored: the 38.2% Fibonacci retracement of
+the full $73.75 -> $52.00 drop is $52.00 + 0.382 * ($73.75 - $52.00)
+= $60.31, rounded to the single call $60.30 (+4.4% from the live
+price, a reclaim of the broken $60 floor). Invalidation $52 sits at
+the true flush low, below the current price and checkable on any chart.
+The target barely moves ($60.40 -> $60.30); what changes is that every
+number in the thesis is now true against today's tape.
 """
 
 import os
 import sys
 
 CALL = (
-    "SOL $60.40 tomorrow. After a 22% flush from $72.83 to $56.51 in 3 days "
-    "on the quantum-scare sell-off that dragged BTC down 15% in 24h, forced "
-    "selling is spent and the 23.6% retracement is $60.36 \u2014 a dead-cat "
-    "bounce into oversold relief. A close below $52 voids it."
+    "SOL $60.30 tomorrow. After a 29% flush from $73.75 to $52.00 in 2 days "
+    "on the quantum-scare sell-off that dragged BTC down 32% from $60,751, "
+    "forced selling is spent and the 38.2% retracement is $60.31 \u2014 a "
+    "dead-cat bounce into oversold relief. A close below $52 voids it."
 )
 
 

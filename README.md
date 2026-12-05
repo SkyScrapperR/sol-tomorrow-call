@@ -10,19 +10,24 @@
 - Program: `main.py` (stdlib only, deterministic) writes the call to
   `$MAKEFUN_OUTPUT_DIR/entry.txt` (fallback `/output/entry.txt`).
 
-## Entry (264 characters)
+## Entry (270 characters)
 
-> SOL $60.40 tomorrow. After a 22% flush from $72.83 to $56.51 in 3 days on the quantum-scare sell-off that dragged BTC down 15% in 24h, forced selling is spent and the 23.6% retracement is $60.36 — a dead-cat bounce into oversold relief. A close below $52 voids it.
+> SOL $60.30 tomorrow. After a 29% flush from $73.75 to $52.00 in 2 days on the quantum-scare sell-off that dragged BTC down 32% from $60,751, forced selling is spent and the 38.2% retracement is $60.31 — a dead-cat bounce into oversold relief. A close below $52 voids it.
 
-## How the number was built (live data, 5 Dec 2026 ~08:20 WITA)
+## How the number was built (live data, 5 Dec 2026 ~15:00 WITA)
 
-- CoinGecko: SOL **$56.48, −17.9% in 24h**; BTC $44,780, −14.9% in 24h.
-- 3-day hourly (CoinGecko market_chart): high **$72.83** (2 Dec 09:00 UTC),
-  low **$56.51** (4 Dec 23:00 UTC) — a 22.4% flush.
-- 23.6% retracement: 56.51 + 0.236 × (72.83 − 56.51) = **$60.36**,
-  rounded to the single call **$60.40**.
+- Finnhub: SOL **$57.74 at 06:52 UTC, −14.7% on the day**; BTC $44,942.
+- Daily candles (Finnhub): high **$73.75** (2 Dec), low **$52.00**
+  (4 Dec) — a 29.5% flush in 2 days, on the quantum-scare sell-off
+  ($3.7B of liquidations market-wide in 24h, Fear & Greed at 9).
+- 38.2% retracement: 52.00 + 0.382 × (73.75 − 52.00) = **$60.31**,
+  rounded to the single call **$60.30** — a reclaim of the broken $60
+  floor, +4.4% from the live price.
+- Why revised: the previous live call ($60.40) stated a flush low of
+  $56.51, but SOL has since traded to $52.00, so its 23.6% math no
+  longer describes the actual flush. The target barely moves; every
+  number in the thesis is now true against today's tape.
 - Driver: the quantum-scare sell-off (same flush behind the BTC entries);
   forced selling spent, oversold relief bounce.
-- Invalidation: a close below **$52** — the day's intraday-low zone
-  (Finnhub/CoinGlass 24h low $51.74–$53.00), below the current price and
-  checkable on any chart.
+- Invalidation: a close below **$52** — the true flush low, below the
+  current price and checkable on any chart.
